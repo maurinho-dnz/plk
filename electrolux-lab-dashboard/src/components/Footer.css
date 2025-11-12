@@ -1,0 +1,28 @@
+.footer {
+  background: var(--primary, #005EB8);
+  color: white;
+  padding: 1rem 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer-logo {
+  width: 140px;
+  height: auto;
+}
+
+.footer-copy {
+  font-size: 0.9rem;
+  opacity: 0.95;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
